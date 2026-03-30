@@ -81,6 +81,24 @@
 \newcommand{\AbstractText}[1]{\par\noindent{\BodySmallFont\textbf{摘要：}#1}\par}
 \newcommand{\KeywordsText}[1]{\par\noindent{\BodySmallFont\textbf{关键词：}#1}\par}
 
+% ===== AI 使用情况报告模板命令（自动无缩进） =====
+\newenvironment{AIReport}{%
+  \clearpage
+  \section{AI 使用情况报告}
+  \begingroup
+  \setlength{\parindent}{0pt}
+}{%
+  \endgroup
+}
+
+\newcommand{\AIFieldSep}{0.35em}
+\newcommand{\AIToolSep}{0.80em}
+
+\newcommand{\AIReportTool}[1]{\vspace{\AIToolSep}\subsection{#1}}
+\newcommand{\AIUsePurpose}[1]{\par\noindent\textbf{具体使用目的和环节：}#1\par\vspace{\AIFieldSep}}
+\newcommand{\AIKeyInteraction}[1]{\par\noindent\textbf{关键交互记录（重要提示词与回复）：}#1\par\vspace{\AIFieldSep}}
+\newcommand{\AIAdoption}[1]{\par\noindent\textbf{采纳和人工修改情况：}#1\par\vspace{\AIFieldSep}}
+
 % ===== 参赛承诺书页（一键渲染） =====
 \newcommand{\CommitmentPage}[1][2026.3]{%
   \clearpage
