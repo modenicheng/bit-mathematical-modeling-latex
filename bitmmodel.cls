@@ -70,6 +70,7 @@
 \RequirePackage{url}
 \RequirePackage[numbers,sort&compress]{natbib}
 \bibliographystyle{gbt7714-numerical}
+\newcommand{\ReferencesPage}[1][refs]{\clearpage\bibliography{#1}\clearpage}
 
 % ===== 语义化结构命令 =====
 \newcommand{\PaperTitle}[1]{%
@@ -136,7 +137,7 @@
     \setlength{\partopsep}{0pt}
     \item 所用 AI 工具名称和版本
     \item 具体使用目的和环节
-    \item 关键交互记录（重要提示词与回复）
+    \item 关键交互记录
     \item 采纳和人工修改情况
   \end{itemize}
 
