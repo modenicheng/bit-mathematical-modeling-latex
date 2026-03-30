@@ -1,0 +1,105 @@
+\documentclass{bitmmodel}
+
+\newcommand{\placeholder}[1]{\textcolor{red}{#1}}
+
+\begin{document}
+
+% ===================== 参赛承诺书页 =====================
+\CommitmentPage
+
+% ===================== 摘要页 =====================
+\thispagestyle{fancy}
+\PaperTitle{\textcolor{red}{论文标题}}
+
+\vspace{1em}
+
+\AbstractText{\placeholder{本页是论文摘要页，单独一页，与后续章节分开。在摘要里面简述所要讨论的是一个什么问题，考虑了哪些因素，利用什么方法建立模型，得到了什么结果，结果反映了现实问题的什么结论等。字数最好在 200--300 范围内。通常摘要应该都是文字，尽量不要放比较大的公式、数据表格、图片等。}}
+
+\vspace{0.8em}
+
+\KeywordsText{\placeholder{此处放置 3--5 个关键词}}
+
+\vfill
+
+\begin{center}
+    {\BodySmallFont\textcolor{red}{***** 编写论文时，请用自己的文字替换红色字体并改为黑色字体 *****}}
+\end{center}
+
+\newpage
+
+% ===================== 正文页 =====================
+\thispagestyle{fancy}
+\PaperTitle{\textcolor{red}{论文标题}}
+
+\section{问题背景}
+\placeholder{解释和说明自己对问题的理解。}
+
+\section{问题分析}
+\placeholder{有理有据地说明研究本问题需要考虑哪些因素，这些因素之间的关系、已有哪些研究结果。在此基础上，说明自己的建模思路。}
+
+\section{模型假设}
+\placeholder{定义模型准备考虑的因素和变量，设定变量间相关性、量化关系。}
+
+\section{模型构建与求解}
+\placeholder{建立模型、求解，误差分析、稳定性分析、灵敏度分析（如有必要）。}
+
+如\figref{fig:model-flow}与\tabref{tab:param-example}所示，本文可在正文中直接完成图表交叉引用。
+
+\begin{figure}[htbp]
+    \centering
+    \fbox{\rule{0pt}{4.2cm}\rule{0.76\linewidth}{0pt}}
+    \caption{示例图：模型流程示意图}
+    \label{fig:model-flow}
+\end{figure}
+
+\begin{table}[htbp]
+    \centering
+    \caption{示例表：参数设置（三线表）}
+    \label{tab:param-example}
+    \begin{tabular}{ccc}
+        \toprule
+        参数 & 含义 & 数值 \\
+        \midrule
+        $\alpha$ & 权重系数 & 0.35 \\
+        $\beta$ & 惩罚系数 & 1.20 \\
+        $N$ & 样本规模 & 200 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{模型结果分析}
+\placeholder{对于所研究的问题来说，模型求解的结果说明了什么，是否符合实际情况，对于现实问题来说有什么启示。}
+
+\section{总结}
+\placeholder{模型的优缺点，还可以有哪些改进的研究思路，对于现实问题的数据采集、工作改进有哪些建议。此处建立的模型还可以用于哪些更宽泛问题的研究。}
+
+% \section{参考文献}
+\placeholder{参考文献应符合学术规范，建议使用 BibTeX 管理。下列引用为示例：专著\cite{z3-book}、期刊\cite{z3-journal}、学位论文\cite{z3-thesis}、论文集\cite{z3-conf}。}
+
+\bibliography{refs}
+
+\section{AI 使用情况报告}
+
+\subsection{豆包电脑客户端，seed2.0 版本}
+\textbf{具体使用目的和环节：} \placeholder{翻译、总结英文文献。}
+
+\textbf{关键交互记录（重要提示词与回复）：} \placeholder{“请总结这篇论文中的数学模型”。}
+
+\textbf{采纳和人工修改情况：} \placeholder{上述内容经缩减修改，用在了论文 1.2.1 模型分析部分，并且进行了规范标注。}
+
+\subsection{CNKI AI}
+\textbf{具体使用目的和环节：} \placeholder{文献智能检索与汇总分析。}
+
+\textbf{关键交互记录（重要提示词与回复）：} \placeholder{“与智能优化算法有关的最新文献有哪些？”}
+
+\textbf{采纳和人工修改情况：} \placeholder{上述内容没有直接用于论文，主要是供成员了解相关背景知识和算法进展。}
+
+\appendix
+\section{附录}
+\subsection{主要程序代码}
+\placeholder{在此粘贴核心程序代码。}
+
+\subsection{主要计算结果}
+\placeholder{在此补充关键中间结果、附图或附表。}
+
+\end{document}
