@@ -66,6 +66,15 @@
 \renewcommand{\headrulewidth}{0.3pt}
 \renewcommand{\footrulewidth}{0.3pt}
 
+% 承诺书页样式：保留页眉/页脚线，但隐藏页码
+\fancypagestyle{commitment}{%
+  \fancyhf{}
+  \fancyhead[C]{\HeaderFont 2026 年北京理工大学数学建模竞赛}
+  \fancyfoot[C]{}
+  \renewcommand{\headrulewidth}{0.3pt}
+  \renewcommand{\footrulewidth}{0.3pt}
+}
+
 % ===== 参考文献 =====
 \RequirePackage{url}
 \RequirePackage[numbers,sort&compress]{natbib}
@@ -104,7 +113,7 @@
 \newcommand{\CommitmentPage}[1][2026.3]{%
   \clearpage
   \begingroup
-  \thispagestyle{fancy}
+  \thispagestyle{commitment}
   \begin{center}
     {\bfseries\SectionFont 参赛承诺书}
   \end{center}
@@ -149,4 +158,6 @@
   }
   \endgroup
   \clearpage
+  \pagenumbering{arabic}
+  \setcounter{page}{1}
 }
